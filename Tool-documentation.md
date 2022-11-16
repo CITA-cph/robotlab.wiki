@@ -1,0 +1,1 @@
+This could be a page for tool-related documentation (ABB hardware, ABB SDK, UR SDK, manuals, drawings of hardware, etc.).
